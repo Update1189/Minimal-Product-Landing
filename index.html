@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Minimal Product Landing</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap">
+      <a class="brand" href="#home">&lt;<span>Olanrewaju ⚡</span>/&gt;</a>
+      <nav class="menu">
+        <a href="#features">Features</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <div class="actions">
+        <a class="btn btn-primary" href="#pricing">Get Started</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <h1>Ship landing pages that convert.</h1>
+          <p class="lead">Clean, fast, and accessible template built with HTML, CSS, and vanilla JS.</p>
+          <div class="cta">
+            <a class="btn btn-primary" href="#pricing">Start Now</a>
+            <a class="btn" href="#features">See Features ↓</a>
+          </div>
+          <ul class="ticks">
+            <li>Responsive grid</li>
+            <li>Zero framework</li>
+            <li>ARIA-friendly</li>
+          </ul>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="phone">
+            <div class="screen"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section light-tint">
+      <div class="wrap">
+        <header class="section-head"><h2>Features</h2></header>
+        <div class="features-grid">
+          <article class="card"><h3>Fast</h3><p>No dependencies. Minimal CSS.</p></article>
+          <article class="card"><h3>Accessible</h3><p>Semantic markup & focus states.</p></article>
+          <article class="card"><h3>Customizable</h3><p>Named colors & variables.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing" class="section warm-tint">
+      <div class="wrap">
+        <header class="section-head"><h2>Pricing</h2><span class="pill">Simple & transparent</span></header>
+        <div class="pricing-grid">
+          <article class="price-card">
+            <h3>Starter</h3>
+            <p class="price">$0</p>
+            <ul><li>1 project</li><li>Basic support</li></ul>
+            <a class="btn" href="#">Choose</a>
+          </article>
+          <article class="price-card featured">
+            <h3>Pro</h3>
+            <p class="price">$9</p>
+            <ul><li>Unlimited projects</li><li>Priority support</li></ul>
+            <a class="btn btn-primary" href="#">Choose</a>
+          </article>
+          <article class="price-card">
+            <h3>Team</h3>
+            <p class="price">$19</p>
+            <ul><li>5 seats</li><li>Email support</li></ul>
+            <a class="btn" href="#">Choose</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section">
+      <div class="wrap">
+        <header class="section-head"><h2>FAQ</h2></header>
+        <details class="faq"><summary>Is this mobile friendly?</summary><p>Yes, fully responsive.</p></details>
+        <details class="faq"><summary>Do I need a framework?</summary><p>Nope — pure HTML/CSS/JS.</p></details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap"><small>© <span id="year"></span> Olanrewaju • Minimal Landing</small></div>
+  </footer>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      document.getElementById("year").textContent = new Date().getFullYear();
+    });
+  </script>
+</body>
+</html>

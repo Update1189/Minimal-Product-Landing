@@ -1,0 +1,245 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Space Grotesk', Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  background-color: white;
+  color: black;
+}
+
+.wrap {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+a:hover {
+  opacity: 0.8;
+}
+
+.topbar {
+  position: sticky;
+  top: 0;
+  background-color: white;
+  border-bottom: 1px solid lightgray;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  z-index: 100;
+}
+
+.topbar .wrap {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+}
+
+.brand {
+  font-weight: bold;
+}
+
+.brand span {
+  background: linear-gradient(90deg, orange, teal);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.menu {
+  display: flex;
+  gap: 15px;
+}
+
+.menu a {
+  padding: 6px 10px;
+  border-radius: 20px;
+}
+
+.menu a:hover {
+  background-color: whitesmoke;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 14px;
+  border: 1px solid gray;
+  border-radius: 20px;
+  background-color: white;
+  cursor: pointer;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, orange, teal);
+  color: white;
+  border: none;
+}
+
+.hero {
+  background: linear-gradient(160deg, black, navy);
+  color: white;
+  padding: 80px 0;
+}
+
+.hero-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+}
+
+.hero-copy {
+  flex: 1;
+}
+
+.hero h1 {
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+.lead {
+  margin-bottom: 15px;
+  color: lightgray;
+}
+
+.cta {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.hero .btn {
+  background-color: rgba(255,255,255,0.1);
+  color: white;
+  border: 1px solid rgba(255,255,255,0.3);
+}
+
+.hero .btn:hover {
+  background-color: rgba(255,255,255,0.25);
+}
+
+.ticks {
+  list-style: "✓ ";
+  padding-left: 20px;
+  color: lightgray;
+}
+
+.hero-art {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.phone {
+  width: 240px;
+  height: 480px;
+  border-radius: 30px;
+  background-color: black;
+  border: 8px solid #222;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+.screen {
+  margin: 12px;
+  border-radius: 22px;
+  height: calc(100% - 24px);
+  background: linear-gradient(orange, teal);
+}
+
+.section {
+  padding: 60px 0;
+}
+
+.section-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.pill {
+  font-size: 12px;
+  padding: 6px 10px;
+  border: 1px solid gray;
+  border-radius: 20px;
+}
+
+.light-tint {
+  background-color: whitesmoke;
+}
+
+.warm-tint {
+  background-color: seashell;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.card {
+  padding: 16px;
+  background-color: white;
+  border: 1px solid lightgray;
+  border-radius: 16px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.card h3 {
+  margin-bottom: 6px;
+}
+
+.pricing-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.price-card {
+  padding: 20px;
+  background-color: white;
+  border: 1px solid lightgray;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.price {
+  font-size: 28px;
+  margin: 10px 0;
+}
+
+.price-card.featured {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.faq {
+  padding: 14px;
+  background-color: white;
+  border: 1px solid lightgray;
+  border-radius: 12px;
+  margin-bottom: 10px;
+}
+
+.footer {
+  text-align: center;
+  color: gray;
+  padding: 30px 0;
+}
